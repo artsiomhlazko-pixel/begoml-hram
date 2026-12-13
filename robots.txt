@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://artsiomhlazko-pixel.github.io/begoml-hram/sitemap.xml
